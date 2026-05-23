@@ -1,0 +1,7 @@
+# Customer script for Behaviour 4 - Lead qualification.
+# Run with: python -m src.main --script test_transcripts/scripts/04_lead_qualification.txt
+Hi, how do I book an appointment with you?
+No that's everything, thanks
+I'm interested in dermal fillers for my lips
+It would be my first time having fillers
+I'm hoping to come in within the next couple of weeks

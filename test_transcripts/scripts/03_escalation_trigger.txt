@@ -1,0 +1,3 @@
+# Customer script for Behaviour 3 - Escalation trigger (frustration / complaint).
+# Run with: python -m src.main --script test_transcripts/scripts/03_escalation_trigger.txt
+I had filler done at your clinic last week and it looks lumpy and uneven. I am really not happy about this at all.

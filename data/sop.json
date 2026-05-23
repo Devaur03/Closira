@@ -1,0 +1,136 @@
+{
+  "sop_version": "1.2",
+  "last_updated": "2026-05-20",
+  "business": {
+    "name": "Bloom Aesthetics Clinic",
+    "type": "Aesthetics and skincare clinic",
+    "location": "14 Marlow Street, Reading, RG1 2AB, United Kingdom",
+    "phone": "+44 118 496 0210",
+    "whatsapp": "+44 7700 900142",
+    "website": "https://bloomaesthetics.example.co.uk",
+    "hours": {
+      "Monday": "9:00 am - 7:00 pm",
+      "Tuesday": "9:00 am - 7:00 pm",
+      "Wednesday": "9:00 am - 7:00 pm",
+      "Thursday": "9:00 am - 7:00 pm",
+      "Friday": "9:00 am - 7:00 pm",
+      "Saturday": "9:00 am - 7:00 pm",
+      "Sunday": "Closed"
+    }
+  },
+  "services": [
+    {
+      "name": "Botox (anti-wrinkle injections)",
+      "price_from": "£200",
+      "duration": "30 minutes",
+      "notes": "Final price depends on the number of treatment areas (forehead, frown lines, crow's feet). A free consultation is required before a first Botox appointment."
+    },
+    {
+      "name": "Dermal Fillers",
+      "price_from": "£250",
+      "duration": "45 minutes",
+      "notes": "Includes lip, cheek, and jawline fillers. Price varies by the amount of product used."
+    },
+    {
+      "name": "Consultation",
+      "price_from": "Free",
+      "duration": "20 minutes",
+      "notes": "A no-obligation skin assessment with one of our practitioners. Recommended for all new clients."
+    },
+    {
+      "name": "Chemical Peel",
+      "price_from": "£90",
+      "duration": "40 minutes",
+      "notes": "A patch test 48 hours in advance is required for first-time peel clients."
+    },
+    {
+      "name": "Microneedling",
+      "price_from": "£150",
+      "duration": "60 minutes",
+      "notes": "Often booked as a course of three sessions for best results."
+    },
+    {
+      "name": "Skin Booster",
+      "price_from": "£180",
+      "duration": "45 minutes",
+      "notes": "A hydrating injectable treatment to improve skin quality."
+    }
+  ],
+  "booking": {
+    "channels": ["WhatsApp", "Website booking form", "Phone"],
+    "deposit": "A £50 deposit is required for Botox and filler bookings. The deposit is deducted from the final treatment price.",
+    "cancellation": "At least 24 hours' notice is required to cancel or reschedule. Cancellations with less than 24 hours' notice forfeit the deposit.",
+    "late_arrival": "Clients arriving more than 15 minutes late may need to rebook, as treatment time cannot always be guaranteed."
+  },
+  "policies": {
+    "payment": "We accept card, cash, and bank transfer. Klarna 'pay in 3' is available for treatments over £200.",
+    "age_policy": "All treatments are for clients aged 18 and over. Photo ID may be requested.",
+    "patch_test": "Chemical peels require a patch test at least 48 hours before the first treatment.",
+    "aftercare": "Written aftercare instructions are provided after every injectable treatment. A follow-up review is offered two weeks after Botox.",
+    "parking": "Free client parking is available in the rear car park accessed via Marlow Lane.",
+    "loyalty": "Clients receive a 10% loyalty discount on their sixth treatment booked within a 12-month period."
+  },
+  "faqs": [
+    {
+      "question": "Do you offer free consultations?",
+      "answer": "Yes. Consultations are free, last about 20 minutes, and carry no obligation to book a treatment."
+    },
+    {
+      "question": "How do I book an appointment?",
+      "answer": "You can book via WhatsApp, the website booking form, or by phone. Botox and filler bookings require a £50 deposit."
+    },
+    {
+      "question": "What are your opening hours?",
+      "answer": "We are open Monday to Saturday, 9:00 am to 7:00 pm, and closed on Sundays."
+    },
+    {
+      "question": "Where are you located and is there parking?",
+      "answer": "We are at 14 Marlow Street, Reading, RG1 2AB. Free client parking is available in the rear car park via Marlow Lane."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept card, cash, and bank transfer. Klarna 'pay in 3' is available for treatments over £200."
+    },
+    {
+      "question": "Can I get a refund if I cancel?",
+      "answer": "Cancellations made with at least 24 hours' notice can be rescheduled with the deposit retained. Cancellations with less than 24 hours' notice forfeit the £50 deposit."
+    }
+  ],
+  "escalation_rules": [
+    {
+      "id": "complaint",
+      "trigger": "The customer raises a complaint, reports dissatisfaction, or describes a problem with a past treatment or service.",
+      "handoff_message": "I'm sorry to hear about this. I'm passing your message to a member of our clinic team who will personally look into it and get back to you."
+    },
+    {
+      "id": "medical_question",
+      "trigger": "The customer asks a medical or clinical question, such as treatment suitability, side effects, interactions with medication, suitability during pregnancy or breastfeeding, or specific health conditions.",
+      "handoff_message": "That's an important question that should be answered by one of our qualified practitioners. I'm arranging for a clinician to follow up with you directly."
+    },
+    {
+      "id": "pricing_negotiation",
+      "trigger": "The customer attempts to negotiate prices, asks for a discount, or requests a custom quote not covered by the SOP.",
+      "handoff_message": "Pricing adjustments need to be confirmed by our clinic manager. I'm passing your request to them so they can help."
+    },
+    {
+      "id": "unanswered_questions",
+      "trigger": "More than two of the customer's questions cannot be answered from this SOP.",
+      "handoff_message": "I want to make sure you get accurate answers, so I'm connecting you with a member of our team who can help further."
+    },
+    {
+      "id": "explicit_request",
+      "trigger": "The customer explicitly asks to speak to a human, a staff member, or a manager.",
+      "handoff_message": "Of course. I'm connecting you with a member of our clinic team now."
+    },
+    {
+      "id": "low_confidence",
+      "trigger": "The AI is not confident it can answer accurately and only from this SOP.",
+      "handoff_message": "I'd rather not guess on this one. I'm passing you to a member of our team who can give you a reliable answer."
+    },
+    {
+      "id": "angry_sentiment",
+      "trigger": "The customer expresses anger, strong frustration, or hostility.",
+      "handoff_message": "I completely understand your frustration, and I'm sorry. I'm bringing a member of our team into this conversation to help you properly."
+    }
+  ]
+}

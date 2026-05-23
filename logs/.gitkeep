@@ -1,0 +1,4 @@
+# This folder holds runtime output:
+#   escalations.log         - one JSON line per escalation
+#   transcripts/            - a saved transcript + summary per session
+# The files themselves are git-ignored; this .gitkeep keeps the folder.

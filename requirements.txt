@@ -1,0 +1,7 @@
+# Closira AI customer-support workflow — dependencies.
+# You only need the SDK for the provider you intend to use; both are listed
+# so either works out of the box.
+
+anthropic>=0.39.0
+openai>=1.40.0
+python-dotenv>=1.0.0

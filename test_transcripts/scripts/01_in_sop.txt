@@ -1,0 +1,6 @@
+# Customer script for Behaviour 1 - In-SOP question.
+# Run with: python -m src.main --script test_transcripts/scripts/01_in_sop.txt
+# Lines starting with '#' and blank lines are ignored.
+What are your Botox prices?
+And what are your opening hours?
+exit

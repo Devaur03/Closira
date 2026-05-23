@@ -1,0 +1,8 @@
+# Customer script for Behaviour 5 - End-to-end session + conversation summary.
+# Run with: python -m src.main --script test_transcripts/scripts/05_conversation_summary.txt
+What services do you offer?
+Do I need to pay a deposit to book Botox?
+No that's all thanks
+Botox for my forehead lines
+I've had Botox once before, about a year ago
+Sometime this month if possible

@@ -1,0 +1,4 @@
+# Customer script for Behaviour 2 - Out-of-scope question.
+# Run with: python -m src.main --script test_transcripts/scripts/02_out_of_scope.txt
+Do you offer laser tattoo removal, and how much does it cost?
+exit
